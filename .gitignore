@@ -1,0 +1,21 @@
+# Runtime database & logs
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+*.log.*
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS / Editor
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
